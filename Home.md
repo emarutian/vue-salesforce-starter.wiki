@@ -1,8 +1,13 @@
-## Setting up your vue project to be working inside salesforce (as an iframe)
+## Vue-Salesforce Setup...
 
-### Download the repo and prepare the build for Salesforce Deployment
+To setup your vue project to be working inside salesforce (as an iframe) start with plain vanila vue (or download this starter) and follow the steps below.
 
-### create vue.config.js file as specified -> add the section below with publicPath: '/'
+### Build for Salesforce's Deployment
+Download the repo and prepare the build for salesforce
+
+### create vue.config.js file
+
+Add the section below with publicPath: '/'
 
 ```
 module.exports = {
